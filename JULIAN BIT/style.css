@@ -1,0 +1,61 @@
+/* Remove gaps and set background */
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    background-image: url('media/d.jpg'); 
+    background-size: cover; 
+    background-attachment: fixed;
+    color: rgb(24, 36, 75); /* Makes text easier to read on backgrounds */
+}
+
+/* Centering Container */
+.center-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* The Logo */
+.logo {
+    width: 300px; /* Adjust size as needed */
+    height: auto;
+    margin-bottom: 20px;
+}
+
+/* The University Name */
+.uni-name {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7); /* Adds a shadow for readability */
+    margin-bottom: 40px;
+}
+
+/* Horizontal Rule Styling */
+.separator {
+    border: 0; 
+    height: 1px; 
+    background: rgba(255,255,255,0.3); 
+    margin-bottom: 40px;
+}
+
+/* Full Width Media Elements */
+.full-width-media {
+    width: 100%;
+    display: block;
+    margin-bottom: 30px;
+}
+
+video.full-width-media {
+    max-height: 80vh;
+    background: rgba(0,0,0,0.5);
+}
+
+.audio-container {
+    padding: 0 10px;
+}
